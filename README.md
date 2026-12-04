@@ -126,9 +126,9 @@ developing my portfolio.
 
 <div align="center">
 
-<img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
+<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
 
-<img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
+<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
 
 <br/>
 
