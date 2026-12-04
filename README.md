@@ -165,19 +165,15 @@ developing my portfolio.
 ---
 
 
+
 ## 🚩 TryHackMe
 
 <div align="center">
 
-<a href="https://tryhackme.com/p/bijoymathewg">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/bijoymathewg.png" alt="TryHackMe Badge"/>
-</a>
-
-<br/>
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-bijoymathewg-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/bijoymathewg)
+[![TryHackMe Badge](./thm_badge.svg)](https://tryhackme.com/p/bijoymathewg)
 
 </div>
+
 
 ---
 
