@@ -121,27 +121,30 @@ developing my portfolio.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bijoymg2023&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=39FF88&icon_color=39FF88&text_color=C9D1D9"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijoymg2023&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=39FF88&text_color=C9D1D9"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=bijoymg2023&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=bijoymg2023&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" alt="GitHub Streak"/>
 
 </div>
 
+
 ---
+
 
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bijoymg2023&bg_color=0d1117&color=39ff88&line=008f39&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bijoymg2023&theme=github_dark" alt="Contribution Activity"/>
 
 </div>
 
