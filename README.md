@@ -126,13 +126,13 @@ developing my portfolio.
 
 <div align="center">
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
+<img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
+<img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=bijoymg2023&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" alt="GitHub Streak"/>
+<img width="55%" src="https://streak-stats.demolab.com?user=bijoymg2023&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" alt="GitHub Streak"/>
 
 </div>
 
