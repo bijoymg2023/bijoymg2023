@@ -139,17 +139,6 @@ developing my portfolio.
 
 ---
 
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bijoymg2023&theme=github_dark" alt="Contribution Activity"/>
-
-</div>
-
----
-
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -170,7 +159,7 @@ developing my portfolio.
 <div align="center">
 
 <a href="https://tryhackme.com/p/bijoymathewg">
-  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="65%"/>
+  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="800" height="200"/>
 </a>
 
 </div>
