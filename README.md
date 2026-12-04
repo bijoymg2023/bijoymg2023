@@ -165,13 +165,19 @@ developing my portfolio.
 ---
 
 
-## 🏴‍☠️ Cybersecurity Learning Platforms
+## 🚩 TryHackMe
 
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
-![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![PortSwigger](https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge)
+<div align="center">
 
-<!-- Add verified platform profile links and badges -->
+<a href="https://tryhackme.com/p/bijoymathewg">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/bijoymathewg.png" alt="TryHackMe Badge"/>
+</a>
+
+<br/>
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-bijoymathewg-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/bijoymathewg)
+
+</div>
 
 ---
 
