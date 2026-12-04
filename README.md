@@ -159,7 +159,7 @@ developing my portfolio.
 <div align="center">
 
 <a href="https://tryhackme.com/p/bijoymathewg">
-  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="400" height="150"/>
+  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="500" height="200"/>
 </a>
 
 </div>
