@@ -1,6 +1,9 @@
+
+<!-- ==================== TERMINAL HEADER ==================== -->
+
 <div align="center">
 
-<img src="./assets/featured/terminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
+<img src="/assets/featured/terminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Penetration+Testing+%26+VAPT;Active+Directory+Security;Continuous+Learner;Enumerate.+Analyse.+Secure." alt="Security interests"/>
 
@@ -8,16 +11,18 @@
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-101c19?style=flat-square&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
 ![Profile Views](https://komarev.com/ghpvc/?username=bijoymg2023&label=Profile%20Views&color=008f39&style=flat-square)
 
-
-
 </div>
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-## 👨‍💻 About Me
+<!-- ==================== ABOUT ME ==================== -->
+
+<img src="/assets/featured/terminal-section-01.svg" alt="About Me — terminal command: whoami" width="100%"/>
 
 <div align="center">
-<img src="./assets/featured/profile-terminal.svg" alt="Animated terminal: whoami — Computer Science, Offenso training, Offensive Security and VAPT, India" width="100%"/>
+
+<img src="/assets/featured/profile-terminal.svg" alt="Animated profile terminal" width="100%"/>
+
 </div>
 
 I am a cybersecurity enthusiast with hands-on training in offensive security, penetration testing and vulnerability assessment.
@@ -33,50 +38,61 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 - 🌱 Continuously developing my technical skills
 - 🇮🇳 Based in India
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-## 🎯 Areas of Interest
+<!-- ==================== AREAS OF INTEREST ==================== -->
+
+<img src="/assets/featured/terminal-section-02.svg" alt="Areas of Interest — terminal command: cat interests.txt" width="100%"/>
+
+```diff
++ Web Application Penetration Testing
++ Network Penetration Testing
++ Active Directory Security
++ Vulnerability Assessment
++ Mobile Application Security
++ Linux and Windows Security
++ Security Automation
++ Capture The Flag (CTF)
++ Governance, Risk and Compliance (GRC)
+```
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+<img src="/assets/featured/terminal-section-03.svg" alt="Featured Projects — terminal command: ls -la projects/" width="100%"/>
 
 <div align="center">
-<img src="./assets/featured/security-domains.svg" alt="Nine security domains listed below" width="100%"/>
-</div>
 
-- Web Application Penetration Testing
-- Network Penetration Testing
-- Active Directory Security
-- Vulnerability Assessment
-- Mobile Application Security
-- Linux and Windows Security
-- Security Automation
-- Capture The Flag (CTF)
-- Governance, Risk and Compliance (GRC)
+<a href="https://github.com/bijoymg2023/kryptify"><img src="/assets/featured/kryptify.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/></a>
+&nbsp;
+<a href="https://github.com/bijoymg2023/RESOFLY"><img src="/assets/featured/resofly.png" alt="RESOFLY — Autonomous Thermal Vision Hub" width="30%"/></a>
+&nbsp;
+<a href="https://github.com/bijoymg2023/Rosetta-Code"><img src="/assets/featured/Rosetta_Code.png" alt="Rosetta Code — Python and Java Code Translator" width="30%"/></a>
 
+<br/>
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
-## 📂 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/bijoymg2023/kryptify"><img src="./assets/featured/kryptify.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/></a>
-<a href="https://github.com/bijoymg2023/RESOFLY"><img src="./assets/featured/resofly.png" alt="RESOFLY — Autonomous Thermal Vision Hub" width="30%"/></a>
-<a href="https://github.com/bijoymg2023/Rosetta-Code"><img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code — Python and Java Code Translator" width="30%"/></a>
-
-<sub>Click a project to explore its repository.</sub>
+<sub><i>Click a project to explore its repository.</i></sub>
 
 </div>
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-## ⚡ Technical Arsenal
+<!-- ==================== TECHNICAL ARSENAL ==================== -->
 
-### Operating Systems
+<img src="/assets/featured/terminal-section-04.svg" alt="Technical Arsenal — terminal command: ls /opt/tools" width="100%"/>
+
+```bash
+bijoy@security:~$ ls /opt/tools/operating-systems
+```
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
 
-### Programming & Scripting
+```bash
+bijoy@security:~$ ls /opt/tools/programming
+```
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -84,7 +100,9 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Cybersecurity Tools
+```bash
+bijoy@security:~$ ls /opt/tools/cybersecurity
+```
 
 ![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
@@ -96,32 +114,41 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge)
 ![Netcat](https://img.shields.io/badge/Netcat-444444?style=for-the-badge)
 
-### Development & Virtualisation
+```bash
+bijoy@security:~$ ls /opt/tools/development-and-virtualisation
+```
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge)
 ![UTM](https://img.shields.io/badge/UTM-007AFF?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-## 🔬 Currently Working On
+<!-- ==================== CURRENTLY WORKING ON ==================== -->
 
-- 🎯 Documenting penetration testing methodologies
-- 🖥️ Practising Active Directory security assessments
-- 📱 Exploring Android application security testing
-- 🛡️ Improving vulnerability assessment and reporting skills
+<img src="/assets/featured/terminal-section-05.svg" alt="Currently Working On — terminal command: cat current-focus.txt" width="100%"/>
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
+```diff
++ [ACTIVE] Documenting penetration testing methodologies
++ [ACTIVE] Practising Active Directory security assessments
++ [ACTIVE] Exploring Android application security testing
++ [ACTIVE] Improving vulnerability assessment and reporting skills
+```
 
-## 📊 GitHub Statistics
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+<img src="/assets/featured/terminal-section-06.svg" alt="GitHub Statistics — terminal command: git log --stat" width="100%"/>
 
 <div align="center">
 
 <img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
+
 <img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
 
 <br/>
@@ -130,10 +157,11 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 </div>
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## 🐍 Contribution Snake
+<img src="/assets/featured/terminal-section-07.svg" alt="Contribution Snake — terminal command: ./contribution-snake" width="100%"/>
 
 <div align="center">
 
@@ -145,21 +173,35 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 </div>
 
-<!-- OPTIONAL_3D_GRAPH: after the workflow succeeds, add the graph here. See SETUP.md. -->
-
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
-## 🚩 TryHackMe
+<!-- ==================== OPTIONAL 3D CONTRIBUTION GRAPH ====================
 
 <div align="center">
 
-<a href="https://tryhackme.com/p/bijoymathewg"><img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="500" height="200"/></a>
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="90%"/>
 
 </div>
 
-<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
+-->
 
-## 🤝 Connect With Me
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== TRYHACKME ==================== -->
+
+<img src="/assets/featured/terminal-section-08.svg" alt="TryHackMe — terminal command: cat tryhackme.profile" width="100%"/>
+
+<div align="center">
+
+<a href="https://tryhackme.com/p/bijoymathewg">
+  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="500" height="200"/>
+</a>
+
+</div>
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== CONNECT WITH ME ==================== -->
+
+<img src="/assets/featured/terminal-section-09.svg" alt="Connect With Me — terminal command: cat contacts.txt" width="100%"/>
 
 <div align="center">
 
@@ -168,8 +210,25 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <!-- Add LinkedIn and professional email here -->
 
-**Stay curious. Keep learning. Hack ethically.**
+</div>
 
-<img src="./assets/featured/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== TERMINAL EXIT ==================== -->
+
+```bash
+bijoy@security:~$ exit
+
+[+] Session complete.
+[+] Stay curious.
+[+] Keep learning.
+[+] Hack ethically.
+
+Connection closed.
+```
+
+<div align="center">
+
+<img src="/assets/featured/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
 
 </div>
