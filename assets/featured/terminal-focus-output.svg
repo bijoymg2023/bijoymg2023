@@ -1,19 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="316" viewBox="0 0 720 316" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title desc">
 <title id="title">Current focus</title><desc id="desc">+ [ACTIVE] Documenting penetration testing methodologies
 + [ACTIVE] Practising Active Directory security assessments
 + [ACTIVE] Exploring Android application security testing
-+ [ACTIVE] Improving vulnerability assessment and reporting skills
-</desc>
-<rect x="1" y="1" width="718" height="314" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
-<path d="M1 42H719" stroke="#24544c"/>
-<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
-<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Current focus</text>
-<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Documenting penetration</text>
-<text x="22" y="98" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">  testing methodologies</text>
-<text x="22" y="127" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Practising Active Directory</text>
-<text x="22" y="156" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">  security assessments</text>
-<text x="22" y="185" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Exploring Android</text>
-<text x="22" y="214" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">  application security testing</text>
-<text x="22" y="243" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Improving vulnerability</text>
-<text x="22" y="272" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">  assessment and reporting skills</text>
-</svg>
++ [ACTIVE] Improving vulnerability assessment and reporting skills</desc>
+<rect x="1" y="1" width="898" height="178" rx="12" fill="#0b141b" stroke="#24544c"/>
+<path d="M1 42H899" stroke="#24544c"/>
+<circle cx="22" cy="22" r="5" fill="#ff6464"/><circle cx="39" cy="22" r="5" fill="#f3bd55"/><circle cx="56" cy="22" r="5" fill="#39ff88"/>
+<text x="450" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="14">Current focus</text>
+<g font-family="monospace" font-size="20"><text x="25" y="72" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Documenting penetration testing methodologies</text><text x="25" y="98" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Practising Active Directory security assessments</text><text x="25" y="124" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Exploring Android application security testing</text><text x="25" y="150" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Improving vulnerability assessment and reporting skills</text></g></svg>

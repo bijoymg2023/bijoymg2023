@@ -1,14 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="154" viewBox="0 0 900 154" role="img" aria-labelledby="title desc">
 <title id="title">Education</title><desc id="desc">+ Degree         : B.Tech — Computer Science and Engineering
 + Classification : First Class
-+ Aggregate CGPA : 7.58
-</desc>
-<rect x="1" y="1" width="718" height="198" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
-<path d="M1 42H719" stroke="#24544c"/>
-<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
-<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Education</text>
-<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Degree         : B.Tech — Computer</text>
-<text x="22" y="98" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">  Science and Engineering</text>
-<text x="22" y="127" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Classification : First Class</text>
-<text x="22" y="156" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Aggregate CGPA : 7.58</text>
-</svg>
++ Aggregate CGPA : 7.58</desc>
+<rect x="1" y="1" width="898" height="152" rx="12" fill="#0b141b" stroke="#24544c"/>
+<path d="M1 42H899" stroke="#24544c"/>
+<circle cx="22" cy="22" r="5" fill="#ff6464"/><circle cx="39" cy="22" r="5" fill="#f3bd55"/><circle cx="56" cy="22" r="5" fill="#39ff88"/>
+<text x="450" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="14">Education</text>
+<g font-family="monospace" font-size="20"><text x="25" y="72" fill="#7ee787" xml:space="preserve">+ Degree         : B.Tech — Computer Science and Engineering</text><text x="25" y="98" fill="#7ee787" xml:space="preserve">+ Classification : First Class</text><text x="25" y="124" fill="#7ee787" xml:space="preserve">+ Aggregate CGPA : 7.58</text></g></svg>

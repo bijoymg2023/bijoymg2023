@@ -1,21 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="345" viewBox="0 0 720 345" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-labelledby="title desc">
 <title id="title">Online labs</title><desc id="desc">online_labs:
   TryHackMe: Cybersecurity labs, guided learning and practical challenges.
   Hack The Box: Hands-on security training and authorized hacking challenges.
   PortSwigger: Web application security and ethical hacking through
-              interactive vulnerability labs.
-</desc>
-<rect x="1" y="1" width="718" height="343" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
-<path d="M1 42H719" stroke="#24544c"/>
-<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
-<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Online labs</text>
-<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">online_labs:</text>
-<text x="22" y="98" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  TryHackMe: Cybersecurity labs, guided</text>
-<text x="22" y="127" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    learning and practical challenges.</text>
-<text x="22" y="156" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  Hack The Box: Hands-on security</text>
-<text x="22" y="185" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    training and authorized hacking</text>
-<text x="22" y="214" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    challenges.</text>
-<text x="22" y="243" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  PortSwigger: Web application security</text>
-<text x="22" y="272" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    and ethical hacking through</text>
-<text x="22" y="301" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    interactive vulnerability labs.</text>
-</svg>
+              interactive vulnerability labs.</desc>
+<rect x="1" y="1" width="898" height="282" rx="12" fill="#0b141b" stroke="#24544c"/>
+<path d="M1 42H899" stroke="#24544c"/>
+<circle cx="22" cy="22" r="5" fill="#ff6464"/><circle cx="39" cy="22" r="5" fill="#f3bd55"/><circle cx="56" cy="22" r="5" fill="#39ff88"/>
+<text x="450" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="14">Online labs</text>
+<g font-family="monospace" font-size="20"><text x="25" y="72" fill="#7ee787" xml:space="preserve">online_labs:</text><text x="25" y="98" fill="#a5d6ff" xml:space="preserve">  TryHackMe: Cybersecurity labs, guided learning and practical</text><text x="25" y="124" fill="#a5d6ff" xml:space="preserve">      challenges.</text><text x="25" y="150" fill="#a5d6ff" xml:space="preserve">  Hack The Box: Hands-on security training and authorized hacking</text><text x="25" y="176" fill="#a5d6ff" xml:space="preserve">      challenges.</text><text x="25" y="202" fill="#a5d6ff" xml:space="preserve">  PortSwigger: Web application security and ethical hacking</text><text x="25" y="228" fill="#a5d6ff" xml:space="preserve">      through</text><text x="25" y="254" fill="#a5d6ff" xml:space="preserve">    interactive vulnerability labs.</text></g></svg>

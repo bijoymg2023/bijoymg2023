@@ -1,25 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="403" viewBox="0 0 720 403" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="256" viewBox="0 0 900 256" role="img" aria-labelledby="title desc">
 <title id="title">Android security lab</title><desc id="desc">android_security_lab:
   target: DIVA (Damn Insecure and Vulnerable App)
 
   description: Mobile application penetration testing in a controlled
                Android emulator environment using Kali Linux.
 
-  environment: DIVA, Genymotion, Kali Linux
-</desc>
-<rect x="1" y="1" width="718" height="401" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
-<path d="M1 42H719" stroke="#24544c"/>
-<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
-<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Android security lab</text>
-<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">android_security_lab:</text>
-<text x="22" y="98" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  target: DIVA (Damn Insecure and</text>
-<text x="22" y="127" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    Vulnerable App)</text>
-<text x="22" y="156" font-family="monospace" font-size="25" fill="#dce8ed" xml:space="preserve"></text>
-<text x="22" y="185" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  description: Mobile application</text>
-<text x="22" y="214" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    penetration testing in a controlled</text>
-<text x="22" y="243" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    Android emulator environment using</text>
-<text x="22" y="272" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">      Kali Linux.</text>
-<text x="22" y="301" font-family="monospace" font-size="25" fill="#dce8ed" xml:space="preserve"></text>
-<text x="22" y="330" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  environment: DIVA, Genymotion, Kali</text>
-<text x="22" y="359" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    Linux</text>
-</svg>
+  environment: DIVA, Genymotion, Kali Linux</desc>
+<rect x="1" y="1" width="898" height="254" rx="12" fill="#0b141b" stroke="#24544c"/>
+<path d="M1 42H899" stroke="#24544c"/>
+<circle cx="22" cy="22" r="5" fill="#ff6464"/><circle cx="39" cy="22" r="5" fill="#f3bd55"/><circle cx="56" cy="22" r="5" fill="#39ff88"/>
+<text x="450" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="14">Android security lab</text>
+<g font-family="monospace" font-size="20"><text x="25" y="72" fill="#7ee787" xml:space="preserve">android_security_lab:</text><text x="25" y="98" fill="#a5d6ff" xml:space="preserve">  target: DIVA (Damn Insecure and Vulnerable App)</text><text x="25" y="136" fill="#a5d6ff" xml:space="preserve">  description: Mobile application penetration testing in a</text><text x="25" y="162" fill="#a5d6ff" xml:space="preserve">      controlled</text><text x="25" y="188" fill="#a5d6ff" xml:space="preserve">    Android emulator environment using Kali Linux.</text><text x="25" y="226" fill="#a5d6ff" xml:space="preserve">  environment: DIVA, Genymotion, Kali Linux</text></g></svg>
