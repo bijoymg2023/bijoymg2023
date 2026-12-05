@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title desc">
+<title id="title">Current focus</title><desc id="desc">+ [ACTIVE] Documenting penetration testing methodologies
++ [ACTIVE] Practising Active Directory security assessments
++ [ACTIVE] Exploring Android application security testing
++ [ACTIVE] Improving vulnerability assessment and reporting skills</desc>
+<rect x="1" y="1" width="898" height="178" rx="12" fill="#0b141b" stroke="#24544c"/>
+<path d="M1 42H899" stroke="#24544c"/>
+<circle cx="22" cy="22" r="5" fill="#ff6464"/><circle cx="39" cy="22" r="5" fill="#f3bd55"/><circle cx="56" cy="22" r="5" fill="#39ff88"/>
+<text x="450" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="14">Current focus</text>
+<g font-family="monospace" font-size="20"><text x="25" y="72" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Documenting penetration testing methodologies</text><text x="25" y="98" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Practising Active Directory security assessments</text><text x="25" y="124" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Exploring Android application security testing</text><text x="25" y="150" fill="#7ee787" xml:space="preserve">+ [ACTIVE] Improving vulnerability assessment and reporting skills</text></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+<title id="title">Areas of interest</title><desc id="desc">+ Web Application Penetration Testing
++ Network Penetration Testing
++ Active Directory Security
++ Vulnerability Assessment
++ Mobile Application Security
++ Linux and Windows Security
++ Security Automation
++ Capture The Flag (CTF)
++ Governance, Risk and Compliance (GRC)</desc>
+<rect x="1" y="1" width="898" height="308" rx="12" fill="#0b141b" stroke="#24544c"/>
+<path d="M1 42H899" stroke="#24544c"/>
+<circle cx="22" cy="22" r="5" fill="#ff6464"/><circle cx="39" cy="22" r="5" fill="#f3bd55"/><circle cx="56" cy="22" r="5" fill="#39ff88"/>
+<text x="450" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="14">Areas of interest</text>
+<g font-family="monospace" font-size="20"><text x="25" y="72" fill="#7ee787" xml:space="preserve">+ Web Application Penetration Testing</text><text x="25" y="98" fill="#7ee787" xml:space="preserve">+ Network Penetration Testing</text><text x="25" y="124" fill="#7ee787" xml:space="preserve">+ Active Directory Security</text><text x="25" y="150" fill="#7ee787" xml:space="preserve">+ Vulnerability Assessment</text><text x="25" y="176" fill="#7ee787" xml:space="preserve">+ Mobile Application Security</text><text x="25" y="202" fill="#7ee787" xml:space="preserve">+ Linux and Windows Security</text><text x="25" y="228" fill="#7ee787" xml:space="preserve">+ Security Automation</text><text x="25" y="254" fill="#7ee787" xml:space="preserve">+ Capture The Flag (CTF)</text><text x="25" y="280" fill="#7ee787" xml:space="preserve">+ Governance, Risk and Compliance (GRC)</text></g></svg>

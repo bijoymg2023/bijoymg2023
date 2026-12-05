@@ -24,24 +24,9 @@
 
 <img src="/assets/featured/profile-terminal.svg" alt="Animated profile terminal" width="100%"/>
 
+<img src="/assets/featured/terminal-about-output.svg" alt="Cybersecurity enthusiast with training in offensive security, penetration testing and VAPT. Computer Science background, Offenso cybersecurity training, Active Directory and network security, mobile application security, CTFs, continuous learning and based in India." width="100%"/>
+
 </div>
-
-```yaml
-profile:
-  role: Cybersecurity Enthusiast
-  training: Offensive Security / Penetration Testing / VAPT
-  mission: Identify weaknesses, understand systems and improve security
-
-attributes:
-  - Computer Science background
-  - Completed cybersecurity training at Offenso
-  - Interested in penetration testing and VAPT
-  - Exploring Active Directory and network security
-  - Learning mobile application security
-  - Practising CTFs and cybersecurity labs
-  - Continuously developing technical skills
-  - Based in India
-```
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
@@ -49,11 +34,7 @@ attributes:
 
 <img src="/assets/featured/terminal-education.svg" alt="Education — terminal command: cat education.txt" width="100%"/>
 
-```diff
-+ Degree         : B.Tech — Computer Science and Engineering
-+ Classification : First Class
-+ Aggregate CGPA : 7.58
-```
+<img src="/assets/featured/terminal-education-output.svg" alt="B.Tech — Computer Science and Engineering, First Class, Aggregate CGPA 7.58" width="100%"/>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
@@ -61,17 +42,7 @@ attributes:
 
 <img src="/assets/featured/terminal-section-02.svg" alt="Areas of Interest — terminal command: cat interests.txt" width="100%"/>
 
-```diff
-+ Web Application Penetration Testing
-+ Network Penetration Testing
-+ Active Directory Security
-+ Vulnerability Assessment
-+ Mobile Application Security
-+ Linux and Windows Security
-+ Security Automation
-+ Capture The Flag (CTF)
-+ Governance, Risk and Compliance (GRC)
-```
+<img src="/assets/featured/terminal-interests-output.svg" alt="Web Application Penetration Testing, Network Penetration Testing, Active Directory Security, Vulnerability Assessment, Mobile Application Security, Linux and Windows Security, Security Automation, Capture The Flag and Governance, Risk and Compliance." width="100%"/>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
@@ -170,56 +141,25 @@ attributes:
 
 <img src="/assets/featured/terminal-security-labs.svg" alt="Security Labs — terminal command: ls -la ~/security-labs/" width="100%"/>
 
+<!-- ONLINE SECURITY LABS -->
+
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=FF5261)](https://tryhackme.com/p/bijoymathewg)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
 [![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
 
-```yaml
-online_labs:
-  TryHackMe: Cybersecurity labs, guided learning and practical challenges.
-  Hack The Box: Hands-on security training and authorized hacking challenges.
-  PortSwigger: Web application security and ethical hacking through
-              interactive vulnerability labs.
-```
+<img src="/assets/featured/terminal-online-labs-output.svg" alt="TryHackMe: cybersecurity labs, guided learning and practical challenges. Hack The Box: hands-on security training and authorized hacking challenges. PortSwigger: web application security and ethical hacking through interactive vulnerability labs." width="100%"/>
 
 <!-- VIRTUAL MACHINE PENETRATION TESTING -->
 
 [![VulnHub](https://img.shields.io/badge/VulnHub-245B78?style=for-the-badge)](https://www.vulnhub.com/)
 
-```yaml
-virtual_machine_penetration_testing:
-  description: Practical exercises on intentionally vulnerable machines
-               downloaded and run in a local virtual lab, using Kali Linux
-               for penetration testing.
-
-  selected_lab_machines:
-    - Metasploitable
-    - HF2019
-    - PwnLab
-    - CryptoBank
-    - SickOs
-    - GreenOptics
-    - Node
-    - SolidState
-    - DC-1
-    - Hackable
-
-  environment: Kali Linux, Virtual Machines, VirtualBox, UTM
-```
+<img src="/assets/featured/terminal-vm-labs-output.svg" alt="Virtual machine penetration testing using Kali Linux. Selected lab machines: Metasploitable, HF2019, PwnLab, CryptoBank, SickOs, GreenOptics, Node, SolidState, DC-1 and Hackable. Lab environment: Kali Linux, Virtual Machines, VirtualBox and UTM." width="100%"/>
 
 <!-- ANDROID APPLICATION SECURITY -->
 
 [![DIVA Android Lab](https://img.shields.io/badge/DIVA_Android_Lab-238636?style=for-the-badge&logo=android&logoColor=3DDC84)](https://vwad.owasp.org/app/diva-android/)
 
-```yaml
-android_security_lab:
-  target: DIVA (Damn Insecure and Vulnerable App)
-
-  description: Mobile application penetration testing in a controlled
-               Android emulator environment using Kali Linux.
-
-  environment: DIVA, Genymotion, Kali Linux
-```
+<img src="/assets/featured/terminal-android-lab-output.svg" alt="DIVA — Damn Insecure and Vulnerable App. Mobile application penetration testing in a controlled Android emulator environment using DIVA, Genymotion and Kali Linux." width="100%"/>
 
 <div align="center">
 
@@ -233,12 +173,7 @@ android_security_lab:
 
 <img src="/assets/featured/terminal-section-05.svg" alt="Currently Working On — terminal command: cat current-focus.txt" width="100%"/>
 
-```diff
-+ [ACTIVE] Documenting penetration testing methodologies
-+ [ACTIVE] Practising Active Directory security assessments
-+ [ACTIVE] Exploring Android application security testing
-+ [ACTIVE] Improving vulnerability assessment and reporting skills
-```
+<img src="/assets/featured/terminal-focus-output.svg" alt="Documenting penetration testing methodologies, practising Active Directory security assessments, exploring Android application security testing and improving vulnerability assessment and reporting skills." width="100%"/>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
@@ -248,13 +183,13 @@ android_security_lab:
 
 <div align="center">
 
-<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
+<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bijoymg2023&theme=github_dark" alt="GitHub Stats"/>
 
-<img width="30%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
+<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bijoymg2023&theme=github_dark" alt="Top Languages"/>
 
 <br/>
 
-<img width="55%" src="https://streak-stats.demolab.com?user=bijoymg2023&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" alt="GitHub Streak"/>
+<img width="80%" src="https://streak-stats.demolab.com?user=bijoymg2023&theme=dark&hide_border=true&background=0D1117&ring=39FF88&fire=39FF88&currStreakLabel=39FF88" alt="GitHub Streak"/>
 
 </div>
 
@@ -283,7 +218,7 @@ android_security_lab:
 <div align="center">
 
 <a href="https://tryhackme.com/p/bijoymathewg">
-  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="500" height="200"/>
+  <img src="https://cdn-images.tryhackme.com/public-profile/bijoymathewg/badge-dark-49f31069d131.png" alt="TryHackMe Profile Badge" width="65%"/>
 </a>
 
 </div>
@@ -308,14 +243,7 @@ android_security_lab:
 
 <img src="/assets/featured/terminal-exit.svg" alt="Terminal command: exit" width="100%"/>
 
-```diff
-+ Session complete.
-+ Stay curious.
-+ Keep learning.
-+ Hack ethically.
-
-Connection closed.
-```
+<img src="/assets/featured/terminal-exit-output.svg" alt="Session complete. Stay curious. Keep learning. Hack ethically. Connection closed." width="100%"/>
 
 <div align="center">
 
