@@ -53,22 +53,17 @@
 
 <div align="center">
 
-<a href="https://github.com/bijoymg2023/kryptify"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify.png"/>
-  <img src="./assets/featured/kryptify-light-v2.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/>
-</picture></a>
+<a href="https://github.com/bijoymg2023/kryptify">
+  <img src="/assets/featured/kryptify-theme.svg" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/>
+</a>
 &nbsp;
-<a href="https://github.com/bijoymg2023/RESOFLY"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/resofly.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/resofly-light.png"/>
-  <img src="/assets/featured/resofly.png" alt="RESOFLY — Autonomous Thermal Vision Hub" width="30%"/>
-</picture></a>
+<a href="https://github.com/bijoymg2023/RESOFLY">
+  <img src="/assets/featured/resofly-theme.svg" alt="RESOFLY — Autonomous Thermal Vision Hub" width="30%"/>
+</a>
 &nbsp;
-<a href="https://github.com/bijoymg2023/Rosetta-Code"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/Rosetta_Code.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/Rosetta-Code-light.png"/>
-  <img src="/assets/featured/Rosetta_Code.png" alt="Rosetta Code — Python and Java Code Translator" width="30%"/>
-</picture></a>
+<a href="https://github.com/bijoymg2023/Rosetta-Code">
+  <img src="/assets/featured/rosetta-theme.svg" alt="Rosetta Code — Python and Java Code Translator" width="30%"/>
+</a>
 
 <br/>
 
@@ -77,7 +72,6 @@
 </div>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
 
 
 <!-- ==================== TECHNICAL ARSENAL ==================== -->
