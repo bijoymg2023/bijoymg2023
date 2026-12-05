@@ -115,7 +115,7 @@ can be mitigated.
 </a>
 &nbsp;
 <a href="https://github.com/bijoymg2023/Rosetta-Code">
-  <img src="./assets/featured/rosetta-code.png" alt="Rosetta_Code" width="30%"/>
+  <img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code" width="30%"/>
 </a>
 
 <br/>
