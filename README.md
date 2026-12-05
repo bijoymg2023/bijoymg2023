@@ -104,16 +104,34 @@ can be mitigated.
 
 ## 📂 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| [Kryptify](https://github.com/bijoymg2023/kryptify) | Existing development project |
-| [RESOFLY](https://github.com/bijoymg2023/RESOFLY) | Existing development project |
-| [Rosetta Code](https://github.com/bijoymg2023/Rosetta-Code) | Programming repository |
+<div align="center">
 
-More cybersecurity projects and practical lab 
-documentation will be added as I continue 
-developing my portfolio.
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/bijoymg2023/kryptify">
+        <img src="./assets/featured/kryptify.png" alt="Kryptify" width="260"/><br/>
+        <sub><b>KRYPTIFY</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/bijoymg2023/RESOFLY">
+        <img src="./assets/featured/resofly.png" alt="Resofly" width="260"/><br/>
+        <sub><b>RESOFLY</b></sub>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/bijoymg2023/Rosetta-Code">
+        <img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code" width="260"/><br/>
+        <sub><b>ROSETTA CODE</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
+</div>
+
+A showcase of selected projects spanning cybersecurity, autonomous systems and code translation.
 ---
 
 ## 🔬 Currently Working On
