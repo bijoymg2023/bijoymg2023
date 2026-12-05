@@ -132,6 +132,16 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+
+## 🌐 3D Contribution Graph
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="90%"/>
+
+</div>
+
+
 ## 🐍 Contribution Snake
 
 <div align="center">
