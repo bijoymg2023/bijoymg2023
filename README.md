@@ -179,6 +179,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+
 <!-- ==================== CONNECT WITH ME ==================== -->
 
 <img src="/assets/featured/terminal-section-09.svg" alt="Connect With Me — terminal command: cat contacts.txt" width="100%"/>
@@ -186,13 +187,13 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-142820?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/bijoymg2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-142820?style=for-the-badge&logo=linkedin&logoColor=39FF88)](https://www.linkedin.com/in/bijoymg03/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-142820?style=for-the-badge&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
-
-<!-- Add LinkedIn and professional email here -->
 
 </div>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
 
 
 <!-- ==================== TERMINAL EXIT ==================== -->
