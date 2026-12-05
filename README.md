@@ -195,7 +195,7 @@ virtual_machine_penetration_testing:
     - PwnLab
     - CryptoBank
     - SickOs
-    -GreenOptics
+    - GreenOptics
     - Node
     - SolidState
     - DC-1
