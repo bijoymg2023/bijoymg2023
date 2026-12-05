@@ -106,32 +106,38 @@ can be mitigated.
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/bijoymg2023/kryptify">
-        <img src="./assets/featured/kryptify.png" alt="Kryptify" width="260"/><br/>
-        <sub><b>KRYPTIFY</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/bijoymg2023/RESOFLY">
-        <img src="./assets/featured/resofly.png" alt="Resofly" width="260"/><br/>
-        <sub><b>RESOFLY</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/bijoymg2023/Rosetta-Code">
-        <img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code" width="260"/><br/>
-        <sub><b>ROSETTA CODE</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/bijoymg2023/kryptify">
+  <img src="./assets/featured/kryptify.png" alt="Kryptify" width="30%"/>
+</a>
+&nbsp;
+<a href="https://github.com/bijoymg2023/RESOFLY">
+  <img src="./assets/featured/resofly.png" alt="RESOFLY" width="30%"/>
+</a>
+&nbsp;
+<a href="https://github.com/bijoymg2023/Rosetta-Code">
+  <img src="./assets/featured/rosetta-code.png" alt="Rosetta Code" width="30%"/>
+</a>
+
+<br/>
+<br/>
+
+<a href="https://github.com/bijoymg2023/kryptify"><b>KRYPTIFY</b></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/bijoymg2023/RESOFLY"><b>RESOFLY</b></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/bijoymg2023/Rosetta-Code"><b>ROSETTA CODE</b></a>
+
+<br/>
+
+<sub>Zero-Knowledge File Integrity Monitor</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<sub>Autonomous Thermal Vision Hub</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<sub>Python ↔ Java Code Translator</sub>
 
 </div>
 
-A showcase of selected projects spanning cybersecurity, autonomous systems and code translation.
+---
 ---
 
 ## 🔬 Currently Working On
