@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/terminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
+<img src="./assets/featuredterminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Penetration+Testing+%26+VAPT;Active+Directory+Security;Continuous+Learner;Enumerate.+Analyse.+Secure." alt="Security interests"/>
 
@@ -12,12 +12,12 @@
 
 </div>
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 👨‍💻 About Me
 
 <div align="center">
-<img src="./assets/profile-terminal.svg" alt="Animated terminal: whoami — Computer Science, Offenso training, Offensive Security and VAPT, India" width="100%"/>
+<img src="./assets/featured/profile-terminal.svg" alt="Animated terminal: whoami — Computer Science, Offenso training, Offensive Security and VAPT, India" width="100%"/>
 </div>
 
 I am a cybersecurity enthusiast with hands-on training in offensive security, penetration testing and vulnerability assessment.
@@ -38,7 +38,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ## 🎯 Areas of Interest
 
 <div align="center">
-<img src="./assets/security-domains.svg" alt="Nine security domains listed below" width="100%"/>
+<img src="./assets/featured/security-domains.svg" alt="Nine security domains listed below" width="100%"/>
 </div>
 
 - Web Application Penetration Testing
@@ -52,7 +52,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 - Governance, Risk and Compliance (GRC)
 
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 📂 Featured Projects
 
@@ -66,7 +66,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 </div>
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## ⚡ Technical Arsenal
 
@@ -106,7 +106,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 🔬 Currently Working On
 
@@ -115,7 +115,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 - 📱 Exploring Android application security testing
 - 🛡️ Improving vulnerability assessment and reporting skills
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Statistics
 
@@ -130,7 +130,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 </div>
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 🐍 Contribution Snake
 
@@ -146,7 +146,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <!-- OPTIONAL_3D_GRAPH: after the workflow succeeds, add the graph here. See SETUP.md. -->
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 🚩 TryHackMe
 
@@ -156,7 +156,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 </div>
 
-<img src="./assets/circuit-divider.svg" width="100%" alt=""/>
+<img src="./assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 ## 🤝 Connect With Me
 
@@ -169,6 +169,6 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 **Stay curious. Keep learning. Hack ethically.**
 
-<img src="./assets/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
+<img src="./assets/featured/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
 
 </div>
