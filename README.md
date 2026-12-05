@@ -102,42 +102,26 @@ can be mitigated.
 
 ---
 
+
 ## 📂 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/bijoymg2023/kryptify">
-  <img src="./assets/featured/kryptify.png" alt="Kryptify" width="30%"/>
-</a>
+<a href="https://github.com/bijoymg2023/kryptify"><img src="./assets/featured/kryptify.png" alt="Kryptify" width="30%"/></a>
 &nbsp;
-<a href="https://github.com/bijoymg2023/RESOFLY">
-  <img src="./assets/featured/resofly.png" alt="RESOFLY" width="30%"/>
-</a>
+<a href="https://github.com/bijoymg2023/RESOFLY"><img src="./assets/featured/resofly.png" alt="RESOFLY" width="30%"/></a>
 &nbsp;
-<a href="https://github.com/bijoymg2023/Rosetta-Code">
-  <img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code" width="30%"/>
-</a>
-
-<br/>
-<br/>
-
-<a href="https://github.com/bijoymg2023/kryptify"><b>KRYPTIFY</b></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/bijoymg2023/RESOFLY"><b>RESOFLY</b></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/bijoymg2023/Rosetta-Code"><b>ROSETTA CODE</b></a>
+<a href="https://github.com/bijoymg2023/Rosetta-Code"><img src="./assets/featured/Rosetta_code.png" alt="Rosetta Code" width="30%"/></a>
 
 <br/>
 
-<sub>Zero-Knowledge File Integrity Monitor</sub>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<sub>Autonomous Thermal Vision Hub</sub>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<sub>Python ↔ Java Code Translator</sub>
+<sub><i>Click on a project to explore its repository.</i></sub>
 
 </div>
 
 ---
+
+
 ---
 
 ## 🔬 Currently Working On
