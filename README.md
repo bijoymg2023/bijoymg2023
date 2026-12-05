@@ -111,7 +111,7 @@ can be mitigated.
 &nbsp;
 <a href="https://github.com/bijoymg2023/RESOFLY"><img src="./assets/featured/resofly.png" alt="RESOFLY" width="30%"/></a>
 &nbsp;
-<a href="https://github.com/bijoymg2023/Rosetta_Code"><img src="./assets/featured/Rosetta_code.png" alt="Rosetta Code" width="30%"/></a>
+<a href="https://github.com/bijoymg2023/Rosetta Code"><img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code" width="30%"/></a>
 
 <br/>
 
