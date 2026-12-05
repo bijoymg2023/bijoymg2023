@@ -1,3 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="Bijoy Mathew George — Cybersecurity and Offensive Security">
+<style>
+@media (prefers-color-scheme: light) {
+  [fill="#080e13"] { fill: #F3F8F5; }
+  [stroke="#080e13"] { stroke: #F3F8F5; }
+  [stop-color="#080e13"] { stop-color: #F3F8F5; }
+  [fill="#0b2921"] { fill: #DCEEE2; }
+  [stroke="#0b2921"] { stroke: #DCEEE2; }
+  [stop-color="#0b2921"] { stop-color: #DCEEE2; }
+  [fill="#0b141b"] { fill: #F3F8F5; }
+  [stroke="#0b141b"] { stroke: #F3F8F5; }
+  [stop-color="#0b141b"] { stop-color: #F3F8F5; }
+  [fill="#0c1820"] { fill: #EAF4EE; }
+  [stroke="#0c1820"] { stroke: #EAF4EE; }
+  [stop-color="#0c1820"] { stop-color: #EAF4EE; }
+  [fill="#071610"] { fill: #EEF7F0; }
+  [stroke="#071610"] { stroke: #EEF7F0; }
+  [stop-color="#071610"] { stop-color: #EEF7F0; }
+  [fill="#245746"] { fill: #9BC8A7; }
+  [stroke="#245746"] { stroke: #9BC8A7; }
+  [stop-color="#245746"] { stop-color: #9BC8A7; }
+  [fill="#24544c"] { fill: #A2C8B0; }
+  [stroke="#24544c"] { stroke: #A2C8B0; }
+  [stop-color="#24544c"] { stop-color: #A2C8B0; }
+  [fill="#215447"] { fill: #A2C8B0; }
+  [stroke="#215447"] { stroke: #A2C8B0; }
+  [stop-color="#215447"] { stop-color: #A2C8B0; }
+  [fill="#1e6f66"] { fill: #91B7A1; }
+  [stroke="#1e6f66"] { stroke: #91B7A1; }
+  [stop-color="#1e6f66"] { stop-color: #91B7A1; }
+  [fill="#39ff88"] { fill: #087C38; }
+  [stroke="#39ff88"] { stroke: #087C38; }
+  [stop-color="#39ff88"] { stop-color: #087C38; }
+  [fill="#7ee787"] { fill: #087C38; }
+  [stroke="#7ee787"] { stroke: #087C38; }
+  [stop-color="#7ee787"] { stop-color: #087C38; }
+  [fill="#80bba4"] { fill: #52665C; }
+  [stroke="#80bba4"] { stroke: #52665C; }
+  [stop-color="#80bba4"] { stop-color: #52665C; }
+  [fill="#9bb4bd"] { fill: #5E6F66; }
+  [stroke="#9bb4bd"] { stroke: #5E6F66; }
+  [stop-color="#9bb4bd"] { stop-color: #5E6F66; }
+  [fill="#e1fff0"] { fill: #1F2937; }
+  [stroke="#e1fff0"] { stroke: #1F2937; }
+  [stop-color="#e1fff0"] { stop-color: #1F2937; }
+  [fill="#dce8ed"] { fill: #24292F; }
+  [stroke="#dce8ed"] { stroke: #24292F; }
+  [stop-color="#dce8ed"] { stop-color: #24292F; }
+  [fill="#67d8dc"] { fill: #0F766E; }
+  [stroke="#67d8dc"] { stroke: #0F766E; }
+  [stop-color="#67d8dc"] { stop-color: #0F766E; }
+  [fill="#6fe5d7"] { fill: #0F766E; }
+  [stroke="#6fe5d7"] { stroke: #0F766E; }
+  [stop-color="#6fe5d7"] { stop-color: #0F766E; }
+  [fill="#a5d6ff"] { fill: #0F766E; }
+  [stroke="#a5d6ff"] { stroke: #0F766E; }
+  [stop-color="#a5d6ff"] { stop-color: #0F766E; }
+}
+</style>
+
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e13"/><stop offset="1" stop-color="#0b2921"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#39ff88" stroke-opacity=".09"/></pattern><linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#39ff88" stop-opacity="0"/><stop offset="1" stop-color="#39ff88" stop-opacity=".15"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="958" height="238" rx="14"/></clipPath></defs>
 <g clip-path="url(#frame)"><rect width="960" height="240" fill="url(#bg)"/><rect width="960" height="240" fill="url(#grid)"/><rect x="0" y="-40" width="960" height="40" fill="url(#scan)"><animate attributeName="y" from="-40" to="240" dur="6s" repeatCount="indefinite"/></rect><path d="M18 55V18H72 M888 18H942V55 M18 185V222H72 M888 222H942V185" fill="none" stroke="#39ff88" stroke-width="2"/><circle cx="43" cy="38" r="4" fill="#39ff88"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle><g font-family="monospace" fill="#80bba4" font-size="12"><text x="56" y="42">PROFILE / BIJOYMG2023</text><text x="914" y="42" text-anchor="end">ETHICAL SECURITY</text></g><text x="480" y="108" text-anchor="middle" fill="#e1fff0" font-family="monospace" font-size="38" font-weight="bold">BIJOY MATHEW GEORGE</text><text x="480" y="145" text-anchor="middle" fill="#39ff88" font-family="monospace" font-size="20" letter-spacing="2">CYBERSECURITY / OFFENSIVE SECURITY</text><text x="480" y="182" text-anchor="middle" fill="#67d8dc" font-family="monospace" font-size="15">[ ENUMERATE. ANALYSE. SECURE. ]</text><rect x="360" y="202" width="240" height="2" fill="#245746"/><rect x="360" y="202" width="60" height="2" fill="#39ff88"><animate attributeName="x" values="360;540;360" dur="5s" repeatCount="indefinite"/></rect></g><rect x="1" y="1" width="958" height="238" rx="14" fill="none" stroke="#245746"/></svg>

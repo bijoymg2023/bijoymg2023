@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24">
-  <path d="M0 12H340L350 4H550L560 12H900" fill="none" stroke="#215447"/>
-  <path d="M0 12H340L350 4H550L560 12H900" pathLength="900" fill="none" stroke="#39ff88" stroke-width="2" stroke-linejoin="round" stroke-dasharray="80 820" stroke-dashoffset="0">
-    <animate attributeName="stroke-dashoffset" values="0;-820;0" dur="9s" repeatCount="indefinite"/>
-  </path>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Animated circuit divider">
+  <style>
+    @media (prefers-color-scheme: light) {
+      .track { stroke: #92B5A0; }
+      .pulse { stroke: #008F39; }
+    }
+  </style>
+  <defs>
+    <clipPath id="bounds"><rect width="900" height="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path class="track" d="M0 16H340L350 5H550L560 16H900" stroke="#24544C" stroke-width="3"/>
+    <path class="pulse" d="M0 16H340L350 5H550L560 16H900" stroke="#39FF88" stroke-width="5" stroke-dasharray="80 1000" stroke-dashoffset="80">
+      <animate attributeName="stroke-dashoffset" from="80" to="-1000" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
 </svg>
