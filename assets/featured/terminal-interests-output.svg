@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="345" viewBox="0 0 720 345" role="img" aria-labelledby="title desc">
+<title id="title">Areas of interest</title><desc id="desc">+ Web Application Penetration Testing
++ Network Penetration Testing
++ Active Directory Security
++ Vulnerability Assessment
++ Mobile Application Security
++ Linux and Windows Security
++ Security Automation
++ Capture The Flag (CTF)
++ Governance, Risk and Compliance (GRC)
+</desc>
+<rect x="1" y="1" width="718" height="343" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
+<path d="M1 42H719" stroke="#24544c"/>
+<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
+<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Areas of interest</text>
+<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Web Application Penetration Testing</text>
+<text x="22" y="98" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Network Penetration Testing</text>
+<text x="22" y="127" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Active Directory Security</text>
+<text x="22" y="156" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Vulnerability Assessment</text>
+<text x="22" y="185" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Mobile Application Security</text>
+<text x="22" y="214" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Linux and Windows Security</text>
+<text x="22" y="243" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Security Automation</text>
+<text x="22" y="272" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Capture The Flag (CTF)</text>
+<text x="22" y="301" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Governance, Risk and Compliance (GRC)</text>
+</svg>

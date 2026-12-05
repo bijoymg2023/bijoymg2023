@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="258" viewBox="0 0 720 258" role="img" aria-labelledby="title desc">
+<title id="title">Session output</title><desc id="desc">+ Session complete.
++ Stay curious.
++ Keep learning.
++ Hack ethically.
+
+Connection closed.
+</desc>
+<rect x="1" y="1" width="718" height="256" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
+<path d="M1 42H719" stroke="#24544c"/>
+<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
+<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Session output</text>
+<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Session complete.</text>
+<text x="22" y="98" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Stay curious.</text>
+<text x="22" y="127" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Keep learning.</text>
+<text x="22" y="156" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">+ Hack ethically.</text>
+<text x="22" y="185" font-family="monospace" font-size="25" fill="#dce8ed" xml:space="preserve"></text>
+<text x="22" y="214" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">Connection closed.</text>
+</svg>

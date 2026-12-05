@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="693" viewBox="0 0 720 693" role="img" aria-labelledby="title desc">
+<title id="title">Virtual machine labs</title><desc id="desc">virtual_machine_penetration_testing:
+  description: Practical exercises on intentionally vulnerable machines
+               downloaded and run in a local virtual lab, using Kali Linux
+               for penetration testing.
+
+  selected_lab_machines:
+    - Metasploitable
+    - HF2019
+    - PwnLab
+    - CryptoBank
+    - SickOs
+    - GreenOptics
+    - Node
+    - SolidState
+    - DC-1
+    - Hackable
+
+  environment: Kali Linux, Virtual Machines, VirtualBox, UTM
+</desc>
+<rect x="1" y="1" width="718" height="691" rx="12" fill="#0b141b" stroke="#24544c" stroke-width="1.5"/>
+<path d="M1 42H719" stroke="#24544c"/>
+<circle cx="18" cy="21" r="5" fill="#ff6464"/><circle cx="34" cy="21" r="5" fill="#f3bd55"/><circle cx="50" cy="21" r="5" fill="#39ff88"/>
+<text x="360" y="27" text-anchor="middle" fill="#9bb4bd" font-family="monospace" font-size="18">Virtual machine labs</text>
+<text x="22" y="69" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">virtual_machine_penetration_testing:</text>
+<text x="22" y="98" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  description: Practical exercises on</text>
+<text x="22" y="127" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    intentionally vulnerable machines</text>
+<text x="22" y="156" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    downloaded and run in a local</text>
+<text x="22" y="185" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">      virtual lab, using Kali Linux</text>
+<text x="22" y="214" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    for penetration testing.</text>
+<text x="22" y="243" font-family="monospace" font-size="25" fill="#dce8ed" xml:space="preserve"></text>
+<text x="22" y="272" font-family="monospace" font-size="25" fill="#7ee787" xml:space="preserve">  selected_lab_machines:</text>
+<text x="22" y="301" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - Metasploitable</text>
+<text x="22" y="330" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - HF2019</text>
+<text x="22" y="359" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - PwnLab</text>
+<text x="22" y="388" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - CryptoBank</text>
+<text x="22" y="417" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - SickOs</text>
+<text x="22" y="446" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - GreenOptics</text>
+<text x="22" y="475" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - Node</text>
+<text x="22" y="504" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - SolidState</text>
+<text x="22" y="533" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - DC-1</text>
+<text x="22" y="562" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    - Hackable</text>
+<text x="22" y="591" font-family="monospace" font-size="25" fill="#dce8ed" xml:space="preserve"></text>
+<text x="22" y="620" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">  environment: Kali Linux, Virtual</text>
+<text x="22" y="649" font-family="monospace" font-size="25" fill="#a5d6ff" xml:space="preserve">    Machines, VirtualBox, UTM</text>
+</svg>
