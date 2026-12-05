@@ -131,10 +131,11 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/terminal-tools-defensive.svg" alt="Defensive Security — SIEM and Monitoring" width="100%"/>
 
-[![Wazuh](https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&logoColor=39FF88&labelColor=173B2B)](https://wazuh.com/)
-[![Splunk](https://img.shields.io/badge/Splunk-0D1117?style=for-the-badge&logo=splunk&logoColor=39FF88&labelColor=173B2B)](https://www.splunk.com/)
+[![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)](https://wazuh.com/)
+[![Splunk](https://img.shields.io/badge/Splunk-252525?style=for-the-badge&logo=splunk&logoColor=FF6B35)](https://www.splunk.com/)
 
 <sub><i>SIEM · Security Monitoring · Log Analysis · Threat Detection</i></sub>
+
 
 <!-- DEVELOPMENT AND VIRTUALISATION -->
 
@@ -193,7 +194,8 @@ virtual_machine_penetration_testing:
     - HF2019
     - PwnLab
     - CryptoBank
-    - SickOsGreenOptics
+    - SickOs
+    -GreenOptics
     - Node
     - SolidState
     - DC-1
@@ -213,7 +215,7 @@ android_security_lab:
   description: Mobile application penetration testing in a controlled
                Android emulator environment using Kali Linux.
 
-  environment: DIVA, LDPlayer, Kali Linux
+  environment: DIVA, Genymotion, Kali Linux
 ```
 
 <div align="center">
