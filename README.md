@@ -15,9 +15,7 @@
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-<!-- ==================== ABOUT ME ==================== -->
-
-<img src="/assets/featured/terminal-section-01.svg" alt="About Me — terminal command: whoami" width="100%"/>
+## 👨‍💻 About Me
 
 <div align="center">
 
@@ -39,7 +37,6 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 - 🇮🇳 Based in India
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
 <!-- ==================== AREAS OF INTEREST ==================== -->
 
 <img src="/assets/featured/terminal-section-02.svg" alt="Areas of Interest — terminal command: cat interests.txt" width="100%"/>
@@ -81,9 +78,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <!-- ==================== TECHNICAL ARSENAL ==================== -->
 
-<img src="/assets/featured/terminal-section-04.svg" alt="Technical Arsenal — ls /opt/tools" width="100%"/>
-
-<br/>
+## ⚡ Technical Arsenal
 
 <img src="/assets/featured/terminal-tools-os.svg" alt="Operating Systems" width="100%"/>
 
@@ -122,7 +117,6 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
 
 <!-- ==================== CURRENTLY WORKING ON ==================== -->
 
