@@ -49,7 +49,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 + Degree         : B.Tech — Computer Science and Engineering
 + Classification : First Class
 + Aggregate CGPA : 7.58
-
+```
 <!-- ==================== AREAS OF INTEREST ==================== -->
 
 <img src="/assets/featured/terminal-section-02.svg" alt="Areas of Interest — terminal command: cat interests.txt" width="100%"/>
