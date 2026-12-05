@@ -18,6 +18,7 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
+
 ## 👨‍💻 About Me
 
 <div align="center">
@@ -26,18 +27,22 @@
 
 </div>
 
-I am a cybersecurity enthusiast with hands-on training in offensive security, penetration testing and vulnerability assessment.
+```yaml
+profile:
+  role: Cybersecurity Enthusiast
+  training: Offensive Security / Penetration Testing / VAPT
+  mission: Identify weaknesses, understand systems and improve security
 
-I enjoy exploring how systems work, identifying security weaknesses and understanding how they can be mitigated.
-
-- 🎓 Computer Science background
-- 🛡️ Completed cybersecurity training at Offenso
-- 🔍 Interested in penetration testing and VAPT
-- 🖥️ Exploring Active Directory and network security
-- 📱 Learning mobile application security
-- 🚩 Practising CTFs and cybersecurity labs
-- 🌱 Continuously developing my technical skills
-- 🇮🇳 Based in India
+attributes:
+  - Computer Science background
+  - Completed cybersecurity training at Offenso
+  - Interested in penetration testing and VAPT
+  - Exploring Active Directory and network security
+  - Learning mobile application security
+  - Practising CTFs and cybersecurity labs
+  - Continuously developing technical skills
+  - Based in India
+```
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
@@ -52,6 +57,7 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ```
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
 
 <!-- ==================== AREAS OF INTEREST ==================== -->
 
