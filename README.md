@@ -54,9 +54,8 @@
 <div align="center">
 
 <a href="https://github.com/bijoymg2023/kryptify"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify.png"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify-light-v2.png"/>
-  <img src="/assets/featured/kryptify.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/featured/kryptify.png"/>
+  <img src="./assets/featured/kryptify-light-v2.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/>
 </picture></a>
 &nbsp;
 <a href="https://github.com/bijoymg2023/RESOFLY"><picture>
