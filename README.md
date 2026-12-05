@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/featuredterminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
+<img src="./assets/featured/terminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Penetration+Testing+%26+VAPT;Active+Directory+Security;Continuous+Learner;Enumerate.+Analyse.+Secure." alt="Security interests"/>
 
