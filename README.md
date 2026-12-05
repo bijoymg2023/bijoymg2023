@@ -18,7 +18,6 @@
 
 <!-- ==================== ABOUT ME ==================== -->
 
-
 ## 👨‍💻 About Me
 
 <div align="center">
@@ -57,7 +56,6 @@ attributes:
 ```
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
 
 <!-- ==================== AREAS OF INTEREST ==================== -->
 
@@ -142,7 +140,6 @@ attributes:
 
 <sub><i>SIEM · Security Monitoring · Log Analysis · Threat Detection</i></sub>
 
-
 <!-- DEVELOPMENT AND VIRTUALISATION -->
 
 <img src="/assets/featured/terminal-tools-development.svg" alt="Development and Virtualisation" width="100%"/>
@@ -159,11 +156,11 @@ attributes:
 
 <img src="/assets/featured/terminal-tools-labs.svg" alt="Security Labs and Practical Training" width="100%"/>
 
-[![Metasploitable](https://img.shields.io/badge/Metasploitable-173B2B?style=for-the-badge&logo=linux&logoColor=39FF88)](https://docs.rapid7.com/metasploit/metasploitable-2/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-173B2B?style=for-the-badge&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-173B2B?style=for-the-badge&logo=hackthebox&logoColor=39FF88)](https://www.hackthebox.com/)
-[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-173B2B?style=for-the-badge&logo=burpsuite&logoColor=39FF88)](https://portswigger.net/web-security)
-[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge&logoColor=39FF88)](https://www.vulnhub.com/)
+[![Metasploitable](https://img.shields.io/badge/Metasploitable-A62C2B?style=for-the-badge&logo=linux&logoColor=white)](https://docs.rapid7.com/metasploit/metasploitable-2/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=FF5261)](https://tryhackme.com/p/bijoymathewg)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
+[![VulnHub](https://img.shields.io/badge/VulnHub-245B78?style=for-the-badge)](https://www.vulnhub.com/)
 
 <sub><i>Hands-on practice with intentionally vulnerable machines, labs and Android applications for authorized security testing.</i></sub>
 
@@ -173,9 +170,9 @@ attributes:
 
 <img src="/assets/featured/terminal-security-labs.svg" alt="Security Labs — terminal command: ls -la ~/security-labs/" width="100%"/>
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-173B2B?style=for-the-badge&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-173B2B?style=for-the-badge&logo=hackthebox&logoColor=39FF88)](https://www.hackthebox.com/)
-[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-173B2B?style=for-the-badge&logo=burpsuite&logoColor=39FF88)](https://portswigger.net/web-security)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=FF5261)](https://tryhackme.com/p/bijoymathewg)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
 
 ```yaml
 online_labs:
@@ -187,7 +184,7 @@ online_labs:
 
 <!-- VIRTUAL MACHINE PENETRATION TESTING -->
 
-[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge)](https://www.vulnhub.com/)
+[![VulnHub](https://img.shields.io/badge/VulnHub-245B78?style=for-the-badge)](https://www.vulnhub.com/)
 
 ```yaml
 virtual_machine_penetration_testing:
@@ -212,7 +209,7 @@ virtual_machine_penetration_testing:
 
 <!-- ANDROID APPLICATION SECURITY -->
 
-[![DIVA Android Lab](https://img.shields.io/badge/DIVA_Android_Lab-173B2B?style=for-the-badge&logo=android&logoColor=39FF88)](https://vwad.owasp.org/app/diva-android/)
+[![DIVA Android Lab](https://img.shields.io/badge/DIVA_Android_Lab-238636?style=for-the-badge&logo=android&logoColor=3DDC84)](https://vwad.owasp.org/app/diva-android/)
 
 ```yaml
 android_security_lab:
