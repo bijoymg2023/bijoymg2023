@@ -45,16 +45,10 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/terminal-education.svg" alt="Education — terminal command: cat education.txt" width="100%"/>
 
-<div align="center">
-
-![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-173B2B?style=for-the-badge&labelColor=0D1117)
-
-![First Class](https://img.shields.io/badge/CLASS-FIRST_CLASS-008F39?style=for-the-badge&labelColor=0D1117)
-![CGPA](https://img.shields.io/badge/CGPA-7.58-008F39?style=for-the-badge&labelColor=0D1117)
-
-</div>
-
-<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+```diff
++ Degree         : B.Tech — Computer Science and Engineering
++ Classification : First Class
++ Aggregate CGPA : 7.58
 
 <!-- ==================== AREAS OF INTEREST ==================== -->
 
@@ -134,10 +128,10 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/terminal-tools-defensive.svg" alt="Defensive Security — SIEM and Monitoring" width="100%"/>
 
-[![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)](https://wazuh.com/)
-[![Splunk](https://img.shields.io/badge/Splunk-202020?style=for-the-badge&logo=splunk&logoColor=FF6B35)](https://www.splunk.com/)
+![Wazuh](https://img.shields.io/badge/Wazuh-0D1117?style=for-the-badge&logoColor=39FF88&labelColor=173B2B)
+![Splunk](https://img.shields.io/badge/Splunk-0D1117?style=for-the-badge&logo=splunk&logoColor=39FF88&labelColor=173B2B)
 
-<sub>Security monitoring · Log analysis · Threat detection · SIEM</sub>
+<sub><i>SIEM · Security Monitoring · Log Analysis · Threat Detection</i></sub>
 
 <!-- DEVELOPMENT AND VIRTUALISATION -->
 
@@ -155,25 +149,86 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/terminal-tools-labs.svg" alt="Security Labs and Practical Training" width="100%"/>
 
-[![Metasploitable](https://img.shields.io/badge/Metasploitable-173B2B?style=for-the-badge&logo=linux&logoColor=39FF88)](https://docs.rapid7.com/metasploit/metasploitable-2/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/bijoymathewg)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
-[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
-[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge)](https://www.vulnhub.com/)
+![Metasploitable](https://img.shields.io/badge/Metasploitable-173B2B?style=for-the-badge&logo=linux&logoColor=39FF88)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-173B2B?style=for-the-badge&logo=tryhackme&logoColor=39FF88)
+![Hack The Box](https://img.shields.io/badge/Hack_The_Box-173B2B?style=for-the-badge&logo=hackthebox&logoColor=39FF88)
+![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-173B2B?style=for-the-badge&logo=burpsuite&logoColor=39FF88)
+![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge&logoColor=39FF88)
 
-Hands-on practice with intentionally vulnerable virtual machines and Android applications for authorized security testing.
+<sub><i>Hands-on practice with intentionally vulnerable machines, labs and Android applications for authorized security testing.</i></sub>
 
-<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+<!-- ==================== SECURITY LABS ==================== -->
 
 <!-- ==================== SECURITY LABS ==================== -->
 
 <img src="/assets/featured/terminal-security-labs.svg" alt="Security Labs — terminal command: ls -la ~/security-labs/" width="100%"/>
 
+### 🚩 TryHackMe
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-bijoymathewg-173B2B?style=for-the-badge&logo=tryhackme&logoColor=39FF88&labelColor=0D1117)](https://tryhackme.com/p/bijoymathewg)
+
+Cybersecurity labs, guided learning and practical challenges.
+
+[![Open Profile](https://img.shields.io/badge/OPEN_PROFILE-173B2B?style=flat-square&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
+
+---
+
+### 📦 Hack The Box
+
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-173B2B?style=for-the-badge&logo=hackthebox&logoColor=39FF88&labelColor=0D1117)](https://www.hackthebox.com/)
+
+Hands-on security training and authorized hacking challenges.
+
+[![Explore Platform](https://img.shields.io/badge/EXPLORE_PLATFORM-173B2B?style=flat-square&logo=hackthebox&logoColor=39FF88)](https://www.hackthebox.com/)
+
+---
+
+### 🌐 PortSwigger Web Security Academy
+
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-173B2B?style=for-the-badge&logo=burpsuite&logoColor=39FF88&labelColor=0D1117)](https://portswigger.net/web-security)
+
+Studying web application security and ethical hacking through interactive vulnerability labs.
+
+[![Open Academy](https://img.shields.io/badge/OPEN_ACADEMY-173B2B?style=flat-square&logo=burpsuite&logoColor=39FF88)](https://portswigger.net/web-security)
+
+---
+
+### 🖥️ Virtual Machine Penetration Testing
+
+[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge&labelColor=0D1117)](https://www.vulnhub.com/)
+
+Practical exercises on intentionally vulnerable machines downloaded and run in a local virtual lab, using Kali Linux for penetration testing.
+
+**Selected lab machines**
+
+`Metasploitable` `HF2019` `PwnLab` `CryptoBank` `SickOsGreenOptics` `Node` `SolidState` `DC-1` `Hackable`
+
+**Lab environment**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-173B2B?style=flat-square&logo=kalilinux&logoColor=39FF88)
+![Virtual Machines](https://img.shields.io/badge/Virtual_Machines-173B2B?style=flat-square)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-173B2B?style=flat-square&logo=virtualbox&logoColor=39FF88)
+![UTM](https://img.shields.io/badge/UTM-173B2B?style=flat-square)
+
+---
+
+### 📱 DIVA Android Security Lab
+
+[![DIVA Android Lab](https://img.shields.io/badge/DIVA_Android_Lab-173B2B?style=for-the-badge&logo=android&logoColor=39FF88&labelColor=0D1117)](https://vwad.owasp.org/app/diva-android/)
+
+Mobile application penetration testing against DIVA (Damn Insecure and Vulnerable App) in a controlled Android emulator environment using Kali Linux.
+
+**Lab environment**
+
+![DIVA](https://img.shields.io/badge/DIVA-173B2B?style=flat-square&logo=android&logoColor=39FF88)
+![LDPlayer](https://img.shields.io/badge/LDPlayer-173B2B?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-173B2B?style=flat-square&logo=kalilinux&logoColor=39FF88)
+
 <div align="center">
-
-![Practical Learning](https://img.shields.io/badge/HANDS--ON_CYBERSECURITY-PRACTICAL_LEARNING-008F39?style=for-the-badge&labelColor=0D1117)
-
+  <sub><i>Practical training performed on intentionally vulnerable targets in controlled lab environments.</i></sub>
 </div>
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 <!-- TRYHACKME -->
 
