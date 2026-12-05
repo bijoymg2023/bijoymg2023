@@ -54,7 +54,7 @@
 <div align="center">
 
 <a href="https://github.com/bijoymg2023/kryptify"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify-light-v3.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify-light.png"/>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify.png"/>
   <img src="/assets/featured/kryptify.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/>
 </picture></a>
