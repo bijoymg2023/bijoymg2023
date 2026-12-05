@@ -68,12 +68,15 @@ can be mitigated.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
+
 ### Programming & Scripting
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
 
 ### Cybersecurity Tools
 
@@ -81,10 +84,11 @@ can be mitigated.
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![BloodHound](https://img.shields.io/badge/BloodHound-CC0000?style=for-the-badge)
-![MobSF](https://img.shields.io/badge/MobSF-24292E?style=for-the-badge)
-![Frida](https://img.shields.io/badge/Frida-EF3E42?style=for-the-badge)
-![ADB](https://img.shields.io/badge/ADB-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Gobuster](https://img.shields.io/badge/Gobuster-222222?style=for-the-badge)
+![SQLmap](https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge)
+![Hydra](https://img.shields.io/badge/Hydra-800080?style=for-the-badge)
+![John the Ripper](https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge)
+![Netcat](https://img.shields.io/badge/Netcat-444444?style=for-the-badge)
 
 ### Development & Virtualisation
 
@@ -92,7 +96,9 @@ can be mitigated.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+![UTM](https://img.shields.io/badge/UTM-007AFF?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ---
 
@@ -112,9 +118,7 @@ developing my portfolio.
 
 ## 🔬 Currently Working On
 
-- Building a cybersecurity project portfolio
 - Documenting penetration testing methodologies
-- Developing Python-based security utilities
 - Practising Active Directory security assessments
 - Exploring Android application security testing
 - Improving vulnerability assessment and reporting skills
