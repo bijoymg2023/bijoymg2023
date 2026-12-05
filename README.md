@@ -78,21 +78,20 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+
 <!-- ==================== TECHNICAL ARSENAL ==================== -->
 
-<img src="/assets/featured/terminal-section-04.svg" alt="Technical Arsenal — terminal command: ls /opt/tools" width="100%"/>
+<img src="/assets/featured/terminal-section-04.svg" alt="Technical Arsenal — ls /opt/tools" width="100%"/>
 
-```bash
-bijoy@security:~$ ls /opt/tools/operating-systems
-```
+<br/>
+
+<img src="/assets/featured/terminal-tools-os.svg" alt="Operating Systems" width="100%"/>
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-```bash
-bijoy@security:~$ ls /opt/tools/programming
-```
+<img src="/assets/featured/terminal-tools-programming.svg" alt="Programming and Scripting" width="100%"/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -100,9 +99,7 @@ bijoy@security:~$ ls /opt/tools/programming
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-```bash
-bijoy@security:~$ ls /opt/tools/cybersecurity
-```
+<img src="/assets/featured/terminal-tools-security.svg" alt="Cybersecurity Tools" width="100%"/>
 
 ![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
@@ -114,19 +111,18 @@ bijoy@security:~$ ls /opt/tools/cybersecurity
 ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge)
 ![Netcat](https://img.shields.io/badge/Netcat-444444?style=for-the-badge)
 
-```bash
-bijoy@security:~$ ls /opt/tools/development-and-virtualisation
-```
+<img src="/assets/featured/terminal-tools-development.svg" alt="Development and Virtualisation" width="100%"/>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ![UTM](https://img.shields.io/badge/UTM-007AFF?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
 
 <!-- ==================== CURRENTLY WORKING ON ==================== -->
 
@@ -214,15 +210,16 @@ bijoy@security:~$ ls /opt/tools/development-and-virtualisation
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+
 <!-- ==================== TERMINAL EXIT ==================== -->
 
-```bash
-bijoy@security:~$ exit
+<img src="/assets/featured/terminal-exit.svg" alt="Terminal command: exit" width="100%"/>
 
-[+] Session complete.
-[+] Stay curious.
-[+] Keep learning.
-[+] Hack ethically.
+```diff
++ Session complete.
++ Stay curious.
++ Keep learning.
++ Hack ethically.
 
 Connection closed.
 ```
@@ -230,5 +227,7 @@ Connection closed.
 <div align="center">
 
 <img src="/assets/featured/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
+
+</div>
 
 </div>
