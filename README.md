@@ -1,75 +1,117 @@
 
-<!-- PROFILE BANNER -->
+<!-- ==================== TERMINAL HEADER ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:008F39&height=220&section=header&text=Bijoy%20Mathew%20George&fontSize=35&fontColor=39FF88&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Offensive%20Security&descAlignY=58&descSize=18" width="100%"/>
+<img src="/assets/featured/terminal-banner.svg" alt="Bijoy Mathew George — Cybersecurity and Offensive Security" width="100%"/>
 
-<a href="https://github.com/bijoymg2023">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Penetration+Testing+%26+VAPT;Active+Directory+Security;Continuous+Learner;Enumerate.+Analyse.+Secure."/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Penetration+Testing+%26+VAPT;Active+Directory+Security;Continuous+Learner;Enumerate.+Analyse.+Secure." alt="Security interests"/>
 
-<br/>
-
+[![GitHub](https://img.shields.io/badge/GitHub-101c19?style=flat-square&logo=github&logoColor=39FF88)](https://github.com/bijoymg2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101c19?style=flat-square&logo=linkedin&logoColor=39FF88)](https://www.linkedin.com/in/bijoymg03/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-101c19?style=flat-square&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
 ![Profile Views](https://komarev.com/ghpvc/?username=bijoymg2023&label=Profile%20Views&color=008f39&style=flat-square)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bijoymg2023)
-
-<!-- Add LinkedIn and TryHackMe profile links here -->
 
 </div>
 
----
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== ABOUT ME ==================== -->
+
 
 ## 👨‍💻 About Me
 
-```bash
-$ whoami
+<div align="center">
+
+<img src="/assets/featured/profile-terminal.svg" alt="Animated profile terminal" width="100%"/>
+
+</div>
+
+```yaml
+profile:
+  role: Cybersecurity Enthusiast
+  training: Offensive Security / Penetration Testing / VAPT
+  mission: Identify weaknesses, understand systems and improve security
+
+attributes:
+  - Computer Science background
+  - Completed cybersecurity training at Offenso
+  - Interested in penetration testing and VAPT
+  - Exploring Active Directory and network security
+  - Learning mobile application security
+  - Practising CTFs and cybersecurity labs
+  - Continuously developing technical skills
+  - Based in India
 ```
 
-I am a cybersecurity enthusiast with hands-on training 
-in offensive security, penetration testing and 
-vulnerability assessment.
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-I enjoy exploring how systems work, identifying 
-security weaknesses and understanding how they 
-can be mitigated.
+<!-- ==================== EDUCATION ==================== -->
 
-- 🎓 Computer Science background
-- 🛡️ Completed cybersecurity training at Offenso
-- 🔍 Interested in penetration testing and VAPT
-- 🖥️ Exploring Active Directory and network security
-- 📱 Learning mobile application security
-- 🚩 Practising CTFs and cybersecurity labs
-- 🌱 Continuously developing my technical skills
-- 🇮🇳 Based in India
+<img src="/assets/featured/terminal-education.svg" alt="Education — terminal command: cat education.txt" width="100%"/>
 
----
+```diff
++ Degree         : B.Tech — Computer Science and Engineering
++ Classification : First Class
++ Aggregate CGPA : 7.58
+```
 
-## 🎯 Areas of Interest
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-- Web Application Penetration Testing
-- Network Penetration Testing
-- Active Directory Security
-- Vulnerability Assessment
-- Mobile Application Security
-- Linux and Windows Security
-- Security Automation
-- Capture The Flag (CTF)
-- Governance, Risk and Compliance (GRC)
 
----
+<!-- ==================== AREAS OF INTEREST ==================== -->
+
+<img src="/assets/featured/terminal-section-02.svg" alt="Areas of Interest — terminal command: cat interests.txt" width="100%"/>
+
+```diff
++ Web Application Penetration Testing
++ Network Penetration Testing
++ Active Directory Security
++ Vulnerability Assessment
++ Mobile Application Security
++ Linux and Windows Security
++ Security Automation
++ Capture The Flag (CTF)
++ Governance, Risk and Compliance (GRC)
+```
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+<img src="/assets/featured/terminal-section-03.svg" alt="Featured Projects — terminal command: ls -la projects/" width="100%"/>
+
+<div align="center">
+
+<a href="https://github.com/bijoymg2023/kryptify"><img src="/assets/featured/kryptify.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/></a>
+&nbsp;
+<a href="https://github.com/bijoymg2023/RESOFLY"><img src="/assets/featured/resofly.png" alt="RESOFLY — Autonomous Thermal Vision Hub" width="30%"/></a>
+&nbsp;
+<a href="https://github.com/bijoymg2023/Rosetta-Code"><img src="/assets/featured/Rosetta_Code.png" alt="Rosetta Code — Python and Java Code Translator" width="30%"/></a>
+
+<br/>
+
+<sub><i>Click a project to explore its repository.</i></sub>
+
+</div>
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== TECHNICAL ARSENAL ==================== -->
 
 ## ⚡ Technical Arsenal
 
-### Operating Systems
+<!-- OPERATING SYSTEMS -->
+
+<img src="/assets/featured/terminal-tools-os.svg" alt="Operating Systems" width="100%"/>
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
+<!-- PROGRAMMING AND SCRIPTING -->
 
-### Programming & Scripting
+<img src="/assets/featured/terminal-tools-programming.svg" alt="Programming and Scripting" width="100%"/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -77,8 +119,9 @@ can be mitigated.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+<!-- OFFENSIVE SECURITY TOOLS -->
 
-### Cybersecurity Tools
+<img src="/assets/featured/terminal-tools-security.svg" alt="Cybersecurity Tools" width="100%"/>
 
 ![Nmap](https://img.shields.io/badge/Nmap-004170?style=for-the-badge)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
@@ -90,7 +133,19 @@ can be mitigated.
 ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge)
 ![Netcat](https://img.shields.io/badge/Netcat-444444?style=for-the-badge)
 
-### Development & Virtualisation
+<!-- DEFENSIVE SECURITY -->
+
+<img src="/assets/featured/terminal-tools-defensive.svg" alt="Defensive Security — SIEM and Monitoring" width="100%"/>
+
+[![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)](https://wazuh.com/)
+[![Splunk](https://img.shields.io/badge/Splunk-252525?style=for-the-badge&logo=splunk&logoColor=FF6B35)](https://www.splunk.com/)
+
+<sub><i>SIEM · Security Monitoring · Log Analysis · Threat Detection</i></sub>
+
+
+<!-- DEVELOPMENT AND VIRTUALISATION -->
+
+<img src="/assets/featured/terminal-tools-development.svg" alt="Development and Virtualisation" width="100%"/>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -98,43 +153,101 @@ can be mitigated.
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ![UTM](https://img.shields.io/badge/UTM-007AFF?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
----
+<!-- SECURITY LABS AND PRACTICAL TRAINING -->
 
+<img src="/assets/featured/terminal-tools-labs.svg" alt="Security Labs and Practical Training" width="100%"/>
 
-## 📂 Featured Projects
+[![Metasploitable](https://img.shields.io/badge/Metasploitable-173B2B?style=for-the-badge&logo=linux&logoColor=39FF88)](https://docs.rapid7.com/metasploit/metasploitable-2/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-173B2B?style=for-the-badge&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-173B2B?style=for-the-badge&logo=hackthebox&logoColor=39FF88)](https://www.hackthebox.com/)
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-173B2B?style=for-the-badge&logo=burpsuite&logoColor=39FF88)](https://portswigger.net/web-security)
+[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge&logoColor=39FF88)](https://www.vulnhub.com/)
+
+<sub><i>Hands-on practice with intentionally vulnerable machines, labs and Android applications for authorized security testing.</i></sub>
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== SECURITY LABS ==================== -->
+
+<img src="/assets/featured/terminal-security-labs.svg" alt="Security Labs — terminal command: ls -la ~/security-labs/" width="100%"/>
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-173B2B?style=for-the-badge&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-173B2B?style=for-the-badge&logo=hackthebox&logoColor=39FF88)](https://www.hackthebox.com/)
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-173B2B?style=for-the-badge&logo=burpsuite&logoColor=39FF88)](https://portswigger.net/web-security)
+
+```yaml
+online_labs:
+  TryHackMe: Cybersecurity labs, guided learning and practical challenges.
+  Hack The Box: Hands-on security training and authorized hacking challenges.
+  PortSwigger: Web application security and ethical hacking through
+              interactive vulnerability labs.
+```
+
+<!-- VIRTUAL MACHINE PENETRATION TESTING -->
+
+[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge)](https://www.vulnhub.com/)
+
+```yaml
+virtual_machine_penetration_testing:
+  description: Practical exercises on intentionally vulnerable machines
+               downloaded and run in a local virtual lab, using Kali Linux
+               for penetration testing.
+
+  selected_lab_machines:
+    - Metasploitable
+    - HF2019
+    - PwnLab
+    - CryptoBank
+    - SickOs
+    - GreenOptics
+    - Node
+    - SolidState
+    - DC-1
+    - Hackable
+
+  environment: Kali Linux, Virtual Machines, VirtualBox, UTM
+```
+
+<!-- ANDROID APPLICATION SECURITY -->
+
+[![DIVA Android Lab](https://img.shields.io/badge/DIVA_Android_Lab-173B2B?style=for-the-badge&logo=android&logoColor=39FF88)](https://vwad.owasp.org/app/diva-android/)
+
+```yaml
+android_security_lab:
+  target: DIVA (Damn Insecure and Vulnerable App)
+
+  description: Mobile application penetration testing in a controlled
+               Android emulator environment using Kali Linux.
+
+  environment: DIVA, Genymotion, Kali Linux
+```
 
 <div align="center">
 
-<a href="https://github.com/bijoymg2023/kryptify"><img src="./assets/featured/kryptify.png" alt="Kryptify" width="30%"/></a>
-&nbsp;
-<a href="https://github.com/bijoymg2023/RESOFLY"><img src="./assets/featured/resofly.png" alt="RESOFLY" width="30%"/></a>
-&nbsp;
-<a href="https://github.com/bijoymg2023/Rosetta Code"><img src="./assets/featured/Rosetta_Code.png" alt="Rosetta Code" width="30%"/></a>
-
-<br/>
-
-<sub><i>Click on a project to explore its repository.</i></sub>
+<sub><i>Practical training performed on intentionally vulnerable targets in controlled lab environments.</i></sub>
 
 </div>
 
----
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+<!-- ==================== CURRENTLY WORKING ON ==================== -->
 
----
+<img src="/assets/featured/terminal-section-05.svg" alt="Currently Working On — terminal command: cat current-focus.txt" width="100%"/>
 
-## 🔬 Currently Working On
+```diff
++ [ACTIVE] Documenting penetration testing methodologies
++ [ACTIVE] Practising Active Directory security assessments
++ [ACTIVE] Exploring Android application security testing
++ [ACTIVE] Improving vulnerability assessment and reporting skills
+```
 
-- Documenting penetration testing methodologies
-- Practising Active Directory security assessments
-- Exploring Android application security testing
-- Improving vulnerability assessment and reporting skills
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
----
+<!-- ==================== GITHUB STATISTICS ==================== -->
 
-
-## 📊 GitHub Statistics
+<img src="/assets/featured/terminal-section-06.svg" alt="GitHub Statistics — terminal command: git log --stat" width="100%"/>
 
 <div align="center">
 
@@ -148,25 +261,27 @@ can be mitigated.
 
 </div>
 
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
----
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
-## 🐍 Contribution Snake
+<img src="/assets/featured/terminal-section-07.svg" alt="Contribution Snake — terminal command: ./contribution-snake" width="100%"/>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/output/github-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/output/github-snake-dark.svg"/>
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/output/github-snake-dark.svg" width="100%"/>
 </picture>
 
 </div>
 
----
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
+<!-- ==================== TRYHACKME ==================== -->
 
-## 🚩 TryHackMe
+<img src="/assets/featured/terminal-section-08.svg" alt="TryHackMe — terminal command: cat tryhackme.profile" width="100%"/>
 
 <div align="center">
 
@@ -176,25 +291,37 @@ can be mitigated.
 
 </div>
 
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
----
+<!-- ==================== CONNECT WITH ME ==================== -->
 
-## 🤝 Connect With Me
+<img src="/assets/featured/terminal-section-09.svg" alt="Connect With Me — terminal command: cat contacts.txt" width="100%"/>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bijoymg2023)
-
-<!-- Add LinkedIn and professional email here -->
+[![GitHub](https://img.shields.io/badge/GitHub-142820?style=for-the-badge&logo=github&logoColor=39FF88)](https://github.com/bijoymg2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-142820?style=for-the-badge&logo=linkedin&logoColor=39FF88)](https://www.linkedin.com/in/bijoymg03/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-142820?style=for-the-badge&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
 
 </div>
 
----
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== TERMINAL EXIT ==================== -->
+
+<img src="/assets/featured/terminal-exit.svg" alt="Terminal command: exit" width="100%"/>
+
+```diff
++ Session complete.
++ Stay curious.
++ Keep learning.
++ Hack ethically.
+
+Connection closed.
+```
 
 <div align="center">
 
-**Stay curious. Keep learning. Hack ethically.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:008F39&height=100&section=footer" width="100%"/>
+<img src="/assets/featured/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
 
 </div>
