@@ -66,7 +66,7 @@
 </picture></a>
 &nbsp;
 <a href="https://github.com/bijoymg2023/Rosetta-Code"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="/assets/featured/Rosetta_Code-light.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="/assets/featured/Rosetta-Code-light.png"/>
   <source media="(prefers-color-scheme: dark)" srcset="/assets/featured/Rosetta_Code.png"/>
   <img src="/assets/featured/Rosetta_Code.png" alt="Rosetta Code — Python and Java Code Translator" width="30%"/>
 </picture></a>
