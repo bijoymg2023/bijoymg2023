@@ -8,12 +8,15 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Penetration+Testing+%26+VAPT;Active+Directory+Security;Continuous+Learner;Enumerate.+Analyse.+Secure." alt="Security interests"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-101c19?style=flat-square&logo=github&logoColor=39FF88)](https://github.com/bijoymg2023)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-101c19?style=flat-square&logo=linkedin&logoColor=39FF88)](https://www.linkedin.com/in/bijoymg03/)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-101c19?style=flat-square&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
 ![Profile Views](https://komarev.com/ghpvc/?username=bijoymg2023&label=Profile%20Views&color=008f39&style=flat-square)
 
 </div>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== ABOUT ME ==================== -->
 
 ## 👨‍💻 About Me
 
@@ -37,6 +40,22 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 - 🇮🇳 Based in India
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== EDUCATION ==================== -->
+
+<img src="/assets/featured/terminal-education.svg" alt="Education — terminal command: cat education.txt" width="100%"/>
+
+<div align="center">
+
+![B.Tech](https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-173B2B?style=for-the-badge&labelColor=0D1117)
+
+![First Class](https://img.shields.io/badge/CLASS-FIRST_CLASS-008F39?style=for-the-badge&labelColor=0D1117)
+![CGPA](https://img.shields.io/badge/CGPA-7.58-008F39?style=for-the-badge&labelColor=0D1117)
+
+</div>
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
 <!-- ==================== AREAS OF INTEREST ==================== -->
 
 <img src="/assets/featured/terminal-section-02.svg" alt="Areas of Interest — terminal command: cat interests.txt" width="100%"/>
@@ -75,16 +94,19 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-
 <!-- ==================== TECHNICAL ARSENAL ==================== -->
 
 ## ⚡ Technical Arsenal
+
+<!-- OPERATING SYSTEMS -->
 
 <img src="/assets/featured/terminal-tools-os.svg" alt="Operating Systems" width="100%"/>
 
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+<!-- PROGRAMMING AND SCRIPTING -->
 
 <img src="/assets/featured/terminal-tools-programming.svg" alt="Programming and Scripting" width="100%"/>
 
@@ -93,6 +115,8 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+<!-- OFFENSIVE SECURITY TOOLS -->
 
 <img src="/assets/featured/terminal-tools-security.svg" alt="Cybersecurity Tools" width="100%"/>
 
@@ -106,6 +130,17 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![John the Ripper](https://img.shields.io/badge/John_the_Ripper-8B0000?style=for-the-badge)
 ![Netcat](https://img.shields.io/badge/Netcat-444444?style=for-the-badge)
 
+<!-- DEFENSIVE SECURITY -->
+
+<img src="/assets/featured/terminal-tools-defensive.svg" alt="Defensive Security — SIEM and Monitoring" width="100%"/>
+
+[![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=for-the-badge)](https://wazuh.com/)
+[![Splunk](https://img.shields.io/badge/Splunk-202020?style=for-the-badge&logo=splunk&logoColor=FF6B35)](https://www.splunk.com/)
+
+<sub>Security monitoring · Log analysis · Threat detection · SIEM</sub>
+
+<!-- DEVELOPMENT AND VIRTUALISATION -->
+
 <img src="/assets/featured/terminal-tools-development.svg" alt="Development and Virtualisation" width="100%"/>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -115,6 +150,111 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 ![UTM](https://img.shields.io/badge/UTM-007AFF?style=for-the-badge)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Google Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+<!-- SECURITY LABS AND PRACTICAL TRAINING -->
+
+<img src="/assets/featured/terminal-tools-labs.svg" alt="Security Labs and Practical Training" width="100%"/>
+
+[![Metasploitable](https://img.shields.io/badge/Metasploitable-173B2B?style=for-the-badge&logo=linux&logoColor=39FF88)](https://docs.rapid7.com/metasploit/metasploitable-2/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/bijoymathewg)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+[![PortSwigger Academy](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
+[![VulnHub](https://img.shields.io/badge/VulnHub-173B2B?style=for-the-badge)](https://www.vulnhub.com/)
+
+Hands-on practice with intentionally vulnerable virtual machines and Android applications for authorized security testing.
+
+<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
+
+<!-- ==================== SECURITY LABS ==================== -->
+
+<img src="/assets/featured/terminal-security-labs.svg" alt="Security Labs — terminal command: ls -la ~/security-labs/" width="100%"/>
+
+<div align="center">
+
+![Practical Learning](https://img.shields.io/badge/HANDS--ON_CYBERSECURITY-PRACTICAL_LEARNING-008F39?style=for-the-badge&labelColor=0D1117)
+
+</div>
+
+<!-- TRYHACKME -->
+
+### 🚩 TryHackMe
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-bijoymathewg-008F39?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0D1117)](https://tryhackme.com/p/bijoymathewg)
+
+Cybersecurity labs, guided learning and practical challenges.
+
+[![View Profile](https://img.shields.io/badge/VIEW_PROFILE-173B2B?style=flat-square&logo=tryhackme&logoColor=39FF88)](https://tryhackme.com/p/bijoymathewg)
+
+<!-- HACK THE BOX -->
+
+### 📦 Hack The Box
+
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-141D2B?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+
+Hands-on security training and authorized hacking challenges.
+
+[![Explore Platform](https://img.shields.io/badge/EXPLORE_PLATFORM-173B2B?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.com/)
+
+<!-- PORTSWIGGER -->
+
+### 🌐 PortSwigger Web Security Academy
+
+[![PortSwigger](https://img.shields.io/badge/PortSwigger_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/web-security)
+
+Studying web application security and ethical hacking through interactive vulnerability labs.
+
+[![View Academy](https://img.shields.io/badge/VIEW_ACADEMY-173B2B?style=flat-square&logo=burpsuite&logoColor=FF6633)](https://portswigger.net/web-security)
+
+---
+
+<!-- VIRTUAL MACHINE PENETRATION TESTING -->
+
+### 🖥️ Virtual Machine Penetration Testing
+
+[![VulnHub](https://img.shields.io/badge/VULNHUB-VM_LABS-008F39?style=for-the-badge&labelColor=0D1117)](https://www.vulnhub.com/)
+
+Practical exercises on intentionally vulnerable machines downloaded and run in a local virtual lab, using Kali Linux for penetration testing.
+
+**Selected lab machines**
+
+![Metasploitable](https://img.shields.io/badge/Metasploitable-173B2B?style=flat-square)
+![HF2019](https://img.shields.io/badge/HF2019-173B2B?style=flat-square)
+![PwnLab](https://img.shields.io/badge/PwnLab-173B2B?style=flat-square)
+![CryptoBank](https://img.shields.io/badge/CryptoBank-173B2B?style=flat-square)
+![SickOsGreenOptics](https://img.shields.io/badge/SickOsGreenOptics-173B2B?style=flat-square)
+![Node](https://img.shields.io/badge/Node-173B2B?style=flat-square)
+![SolidState](https://img.shields.io/badge/SolidState-173B2B?style=flat-square)
+![DC-1](https://img.shields.io/badge/DC--1-173B2B?style=flat-square)
+![Hackable](https://img.shields.io/badge/Hackable-173B2B?style=flat-square)
+
+**Lab environment**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-173B2B?style=flat-square&logo=kalilinux&logoColor=39FF88)
+![Virtual Machines](https://img.shields.io/badge/Virtual_Machines-173B2B?style=flat-square)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-173B2B?style=flat-square&logo=virtualbox&logoColor=39FF88)
+![UTM](https://img.shields.io/badge/UTM-173B2B?style=flat-square)
+
+---
+
+<!-- ANDROID APPLICATION SECURITY -->
+
+### 📱 DIVA Android Security Lab
+
+[![Android Security](https://img.shields.io/badge/ANDROID-MOBILE_PENTESTING-008F39?style=for-the-badge&logo=android&logoColor=3DDC84&labelColor=0D1117)](https://vwad.owasp.org/app/diva-android/)
+
+Mobile application penetration testing against DIVA (Damn Insecure and Vulnerable App) in a controlled Android emulator environment using Kali Linux.
+
+**Lab environment**
+
+![DIVA](https://img.shields.io/badge/DIVA-173B2B?style=flat-square&logo=android&logoColor=3DDC84)
+![LDPlayer](https://img.shields.io/badge/LDPlayer-173B2B?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-173B2B?style=flat-square&logo=kalilinux&logoColor=39FF88)
+
+<div align="center">
+
+<sub><i>Practical training performed on intentionally vulnerable targets in controlled lab environments.</i></sub>
+
+</div>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
@@ -179,7 +319,6 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
-
 <!-- ==================== CONNECT WITH ME ==================== -->
 
 <img src="/assets/featured/terminal-section-09.svg" alt="Connect With Me — terminal command: cat contacts.txt" width="100%"/>
@@ -193,8 +332,6 @@ I enjoy exploring how systems work, identifying security weaknesses and understa
 </div>
 
 <img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
-
-
 
 <!-- ==================== TERMINAL EXIT ==================== -->
 
@@ -212,7 +349,5 @@ Connection closed.
 <div align="center">
 
 <img src="/assets/featured/matrix-footer.svg" width="100%" alt="Animated Matrix-inspired footer"/>
-
-</div>
 
 </div>
