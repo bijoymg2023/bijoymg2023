@@ -52,21 +52,22 @@
 <img src="/assets/featured/terminal-section-03.svg" alt="Featured Projects — terminal command: ls -la projects/" width="100%"/>
 
 <div align="center">
+
 <a href="https://github.com/bijoymg2023/RESOFLY"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/resofly-light.png"/>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/resofly.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/main/assets/featured/resofly-light.png"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/main/assets/featured/resofly.png"/>
   <img src="/assets/featured/resofly.png" alt="RESOFLY — Autonomous Thermal Vision Hub" width="30%"/>
 </picture></a>
 &nbsp;
-  <a href="https://github.com/bijoymg2023/Rosetta-Code"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/Rosetta-Code-light.png"/>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/Rosetta_Code.png"/>
+<a href="https://github.com/bijoymg2023/Rosetta-Code"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/main/assets/featured/Rosetta-Code-light.png"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/main/assets/featured/Rosetta_Code.png"/>
   <img src="/assets/featured/Rosetta_Code.png" alt="Rosetta Code — Python and Java Code Translator" width="30%"/>
 </picture></a>
 &nbsp;
 <a href="https://github.com/bijoymg2023/kryptify"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify-light.png"/>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/test_dark_light/assets/featured/kryptify.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/main/assets/featured/kryptify-light.png"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijoymg2023/bijoymg2023/main/assets/featured/kryptify.png"/>
   <img src="/assets/featured/kryptify.png" alt="Kryptify — Zero-Knowledge File Integrity Monitor" width="30%"/>
 </picture></a>
 
@@ -76,7 +77,6 @@
 
 </div>
 
-<img src="/assets/featured/circuit-divider.svg" width="100%" alt=""/>
 
 <!-- ==================== TECHNICAL ARSENAL ==================== -->
 
